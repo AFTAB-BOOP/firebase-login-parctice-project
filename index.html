@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>fire base login page</title>
+
+    <style>
+        *{
+            padding: 0%;
+            margin: 0;
+            box-sizing: border-box;
+        }
+
+        body{
+            background-color: #fff;
+            font-family: sans-serif;
+            height: 100vh;
+            align-items: center;
+            justify-content: center;
+            display: flex;
+
+        }
+
+        .containter{
+            background-color: #fff;
+            padding: 20px;
+            text-align: left;
+            display: flex;
+            flex-direction: column;
+            width: 450px;
+            /* box-shadow: 2px 2px 5px ; */
+            border-radius: 15px;
+            gap: 20px;
+            border: 1px solid #eee;}
+
+            .containter h2{
+                padding: 10px;
+                margin: 10px;
+                color: blueviolet;
+                font-size: 40px; 
+            }
+
+            .containter input{
+                flex: 1;
+                padding: 8px;
+                margin-top: 10px;
+                /* border: none; */
+                text-transform: capitalize;
+                border: 1px solid #ddd;
+                font-size: 16px;
+                border-radius:  8px;
+                /* color: #6464; */
+                outline: none;
+
+            }
+            #btn{
+                margin-top: 20px;
+                background-color: green;
+                color: #fff;
+                font-weight: bold;
+                cursor: pointer;
+                border-radius: 8px;
+                width: 140px;
+                margin-left: 30%;
+
+            }
+    </style>
+</head>
+<body>
+
+    <div class="containter">
+        <h2>SignUp here </h2>
+
+        <input type="email" id="email" placeholder="enter email here">
+        <input type="password" id="pass" placeholder="enter pass here">
+
+        <input id="btn" type="button" value="Sign Up">
+
+
+        <div class="icons">
+
+        </div>
+
+    </div>
+    
+
+
+
+    
+    <script type="module" src="auth.js"></script>
+</body>
+</html>
